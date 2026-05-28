@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "blog": "Blog",
+    "github": "GitHub",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "home": {
+    "greeting": "Hi, I'm",
+    "name": "Guo Fulin",
+    "title": "Java / Agent Engineer",
+    "subtitle": "AI Engineering · Distributed Systems · Multi-Agent Architecture",
+    "cta_contact": "Contact Me",
+    "cta_projects": "View Projects",
+    "skills_title": "Tech Stack"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "Core projects I've worked on",
+    "project_1_title": "Online Education Platform + AI Assistant (Multi-Agent)",
+    "project_1_period": "2025/04 - Present",
+    "project_1_overview": "An online education platform built on Spring Cloud microservices, integrated with a multi-agent AI assistant system for intelligent Q&A, course recommendations, and learning progress management.",
+    "section_arch": "Tech Architecture",
+    "section_arch_desc": "SpringBoot + Spring Cloud + Spring Cloud Alibaba + Spring AI + Spring AI Alibaba + Mybatis/MybatisPlus + Elasticsearch + Redis",
+    "section_agent": "Multi-Agent Collaboration",
+    "section_agent_desc": "Built a multi-agent system with Spring AI. Designed an AbstractAgent abstraction layer for streaming responses and context management, with RouteAgent for intent recognition and dynamic routing across consultation, recommendation, and course purchase scenarios.",
+    "section_rag": "RAG & Vector Search",
+    "section_rag_desc": "Integrated Elasticsearch for knowledge base retrieval (latency < 300ms), effectively reducing LLM hallucinations. Built CourseTools and other business toolkits, solving context loss issues in Feign remote calls for real-time data operations.",
+    "section_perf": "UX Optimization",
+    "section_perf_desc": "Implemented SSE streaming with Spring WebFlux (Flux), controlling TTFB within 2 seconds for a fluid conversational experience.",
+    "section_cache": "Cache & Delayed Dual-Write",
+    "section_cache_desc": "Learning progress cached in Redis Hash with JDK DelayQueue (20s trigger). When the delay expires, Redis moment checks user status and only triggers MySQL batch writes when progress is stable (user stopped watching). DB QPS reduced by approximately 80%."
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Tech writing & learning notes",
+    "coming_soon": "Coming Soon",
+    "coming_soon_desc": "Organizing project experience and technical insights. Great content is on the way."
+  },
+  "github": {
+    "title": "GitHub",
+    "subtitle": "Open source & practice projects",
+    "no_repos": "No public repositories yet",
+    "visit": "View Project"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Education · Interests · Career",
+    "education_title": "Education",
+    "education_school": "Henan University of Technology",
+    "education_major": "Software Engineering",
+    "education_period": "2024/09 - 2028/06",
+    "interests_title": "Interests",
+    "interests_1": "Following cutting-edge AI/LLM trends and open-source ecosystem",
+    "interests_2": "Deeply exploring complex business logic in distributed systems",
+    "interests_3": "Passionate about AI engineering and real-world deployment",
+    "direction_title": "Career Direction",
+    "direction_desc": "Dedicated to combining cutting-edge AI technology with engineering practice, focusing on AI Agents, RAG, and distributed systems, pursuing high-performance and highly available technical solutions."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Let's talk",
+    "email": "Email",
+    "phone": "Phone",
+    "location": "Location",
+    "location_value": "Zhengzhou, Henan, China"
+  },
+  "footer": {
+    "copyright": "© 2025 Guo Fulin. All rights reserved.",
+    "built_with": "Built with Vue 3 & Vite"
+  }
+}
