@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "首页",
+    "projects": "项目",
+    "blog": "博客",
+    "github": "GitHub",
+    "about": "关于",
+    "contact": "联系方式"
+  },
+  "home": {
+    "greeting": "你好，我是",
+    "name": "郭福林",
+    "title": "Java / Agent 工程师",
+    "subtitle": "专注 AI 工程化落地 · 分布式系统 · 多智能体架构",
+    "cta_contact": "联系我",
+    "cta_projects": "查看项目",
+    "skills_title": "技术栈"
+  },
+  "projects": {
+    "title": "项目经历",
+    "subtitle": "参与开发的核心项目",
+    "project_1_title": "在线教育平台 + AI智能助教 (Agent多智能体)",
+    "project_1_period": "2025/04 - 至今",
+    "project_1_overview": "基于 Spring Cloud 微服务架构的在线教育平台，集成多 Agent 智能助教系统，实现智能咨询、课程推荐、学习进度管理等功能。",
+    "section_arch": "技术架构",
+    "section_arch_desc": "SpringBoot + Spring Cloud + Spring Cloud Alibaba + Spring AI + Spring AI Alibaba + Mybatis/MybatisPlus + Elasticsearch + Redis",
+    "section_agent": "多 Agent 协作架构",
+    "section_agent_desc": "基于 Spring AI 搭建多智能体系统。设计 AbstractAgent 抽象层封装流式响应与上下文管理，通过 RouteAgent 实现意图识别与动态路由，支撑咨询、推荐、购课等业务场景。",
+    "section_rag": "检索增强与向量库 RAG",
+    "section_rag_desc": "集成 Elasticsearch 实现知识库检索（延迟 < 300ms），有效降低大模型幻觉；封装 CourseTools 等业务工具集，解决 Feign 远程调用中用户上下文丢失的痛点，实现模型对业务数据的实时操作。",
+    "section_perf": "用户体验优化",
+    "section_perf_desc": "基于 Spring WebFlux (Flux) 实现 SSE 流式输出，TTFB 控制在 2 秒内，实现流畅对话体验。",
+    "section_cache": "缓存与延迟双写",
+    "section_cache_desc": "用户播放视频时，进度实时写入 Redis Hash，加入 DelayQueue（20秒触发）。队列到期后通过 Redis moment 判断用户状态，仅当进度无变化（停止观看）时才触发批量写入 MySQL。利用延迟写入 + 覆盖旧数据机制，DB QPS 下降约 80%。"
+  },
+  "blog": {
+    "title": "博客",
+    "subtitle": "技术分享与学习记录",
+    "coming_soon": "文章正在路上...",
+    "coming_soon_desc": "正在整理项目经验和技术积累，精彩内容即将呈现。"
+  },
+  "github": {
+    "title": "GitHub",
+    "subtitle": "开源项目与技术实践",
+    "no_repos": "暂无公开项目",
+    "visit": "查看项目"
+  },
+  "about": {
+    "title": "关于我",
+    "subtitle": "教育背景 · 个人兴趣 · 职业方向",
+    "education_title": "教育背景",
+    "education_school": "河南工业大学",
+    "education_major": "软件工程 · 一本",
+    "education_period": "2024/09 - 2028/06",
+    "interests_title": "个人兴趣",
+    "interests_1": "持续关注 AI 大模型前沿动态及开源生态",
+    "interests_2": "热衷钻研分布式等场景下的复杂业务逻辑和技术体系",
+    "interests_3": "对 AI 工程化落地方向有浓厚兴趣",
+    "direction_title": "职业方向",
+    "direction_desc": "致力于将前沿 AI 技术与工程实践相结合，专注于 AI Agent、RAG、分布式系统等方向，追求高性能、高可用的技术方案。"
+  },
+  "contact": {
+    "title": "联系方式",
+    "subtitle": "期待与您交流",
+    "email": "邮箱",
+    "phone": "手机",
+    "location": "所在地",
+    "location_value": "河南省郑州市"
+  },
+  "footer": {
+    "copyright": "© 2025 郭福林. All rights reserved.",
+    "built_with": "Built with Vue 3 & Vite"
+  }
+}
