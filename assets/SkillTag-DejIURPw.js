@@ -1,1 +1,0 @@
-import{_ as e,a as t,f as n,u as r}from"./index-DYtQgt7M.js";var i={__name:`SkillTag`,props:{variant:{type:String,default:`default`}},setup(i){return(a,o)=>(r(),t(`span`,{class:e([`skill-tag`,i.variant])},[n(a.$slots,`default`)],2))}};export{i as t};
