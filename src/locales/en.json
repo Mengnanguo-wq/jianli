@@ -36,8 +36,10 @@
   "blog": {
     "title": "Blog",
     "subtitle": "Tech writing & learning notes",
-    "coming_soon": "Coming Soon",
-    "coming_soon_desc": "Organizing project experience and technical insights. Great content is on the way."
+    "visit_title": "Welcome to My Blog",
+    "visit_desc": "Here I share my technical practices and learning notes in Java, AI Engineering, Distributed Systems, and more.",
+    "url_label": "Blog URL",
+    "visit_btn": "Visit Blog"
   },
   "github": {
     "title": "GitHub",

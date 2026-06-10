@@ -36,8 +36,10 @@
   "blog": {
     "title": "博客",
     "subtitle": "技术分享与学习记录",
-    "coming_soon": "文章正在路上...",
-    "coming_soon_desc": "正在整理项目经验和技术积累，精彩内容即将呈现。"
+    "visit_title": "欢迎访问我的博客",
+    "visit_desc": "在这里记录和分享我在 Java、AI 工程化、分布式系统等领域的技术实践与学习心得。",
+    "url_label": "博客网址",
+    "visit_btn": "前往博客"
   },
   "github": {
     "title": "GitHub",

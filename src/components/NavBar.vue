@@ -8,15 +8,26 @@
       </router-link>
 
       <div class="nav-links" :class="{ open: mobileOpen }">
-        <router-link
-          v-for="item in navItems"
-          :key="item.path"
-          :to="item.path"
-          :class="{ active: $route.path === item.path }"
-          @click="mobileOpen = false"
-        >
-          {{ $t(item.labelKey) }}
-        </router-link>
+        <template v-for="item in navItems" :key="item.path">
+          <a
+            v-if="item.external"
+            :href="item.external"
+            target="_blank"
+            rel="noopener noreferrer"
+            @click="mobileOpen = false"
+          >
+            {{ $t(item.labelKey) }}
+            <span class="external-icon">↗</span>
+          </a>
+          <router-link
+            v-else
+            :to="item.path"
+            :class="{ active: $route.path === item.path }"
+            @click="mobileOpen = false"
+          >
+            {{ $t(item.labelKey) }}
+          </router-link>
+        </template>
       </div>
 
       <div class="nav-actions">
@@ -47,7 +58,7 @@ const currentLang = computed(() => locale.value)
 const navItems = [
   { path: '/', labelKey: 'nav.home' },
   { path: '/projects', labelKey: 'nav.projects' },
-  { path: '/blog', labelKey: 'nav.blog' },
+  { path: '/blog', labelKey: 'nav.blog', external: 'https://guofolin-blog.pages.dev' },
   { path: '/github', labelKey: 'nav.github' },
   { path: '/about', labelKey: 'nav.about' },
   { path: '/contact', labelKey: 'nav.contact' }
@@ -169,6 +180,12 @@ if (typeof window !== 'undefined') {
 .lang-toggle:hover {
   border-color: var(--accent-primary);
   color: var(--accent-primary);
+}
+
+.external-icon {
+  font-size: 11px;
+  margin-left: 2px;
+  opacity: 0.6;
 }
 
 .hamburger {
